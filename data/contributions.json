@@ -1,13 +1,13 @@
 {
  "username": "SuhaasS",
- "total": 2580,
- "current_streak": 68,
- "longest_streak": 68,
+ "total": 2581,
+ "current_streak": 69,
+ "longest_streak": 69,
  "best_day": {
   "date": "2026-08-20",
   "count": 187
  },
- "active_days": 190,
+ "active_days": 191,
  "monthly": {
   "2025-12": 14,
   "2026-01": 19,
@@ -21,44 +21,9 @@
   "2026-09": 777,
   "2026-10": 406,
   "2026-11": 326,
-  "2026-12": 42
+  "2026-12": 43
  },
  "days": [
-  {
-   "date": "2025-12-07",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-08",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-09",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-10",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-11",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-12",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-13",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-14",
    "level": 0,
@@ -1876,6 +1841,11 @@
   },
   {
    "date": "2026-12-12",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-13",
    "level": 0,
    "count": 0
   }
